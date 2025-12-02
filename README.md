@@ -22,13 +22,10 @@ ChatBIA se enfoca únicamente en temas relacionados con el espectro autista, per
 ## 👥 Equipo de desarrollo
 
 AudiFeel es desarrollado por el siguiente equipo:
-
-- **Edgar Molina Fabela**  
-- **Garinel Enrique Rodríguez Guerrero**  
-- **Peñuelas Cardenas Cesar Alexis**    
-- **Ángel Quiñonez Agramon**  
-- **Eric Said Mora López**
-- **Brandon Orozco**
+ 
+- **Peñuelas Cardenas Cesar Alexis**     
+- **Lennyn Alejandro Castillejo Robles**
+- **Noel Serna Segura**
 
 ---
 
